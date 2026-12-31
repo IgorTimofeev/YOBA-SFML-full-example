@@ -659,8 +659,6 @@ int main() {
 		application.invalidate();
 		// Handling enqueued events, polling HIDs, playing animations, calling onTick(), etc.
 		application.tick();
-		// Computing size of UI elements & arranging them in the screen space
-		application.updateLayout();
 		// Rendering UI on assigned rendering target (SFML sprite in this case)
 		application.render();
 
